@@ -14,9 +14,10 @@ def signup_interface():
     print("=== Signup Interface ===")
     username = input("Enter a username: ").strip()
     password = input("Enter a password: ").strip()
-    
+    #Update: validate password format here, before entering role
     while True:
         role = input("Enter your role (e.g., Clients, Premium Clients, Financial Advisors, Financial Planners, Tellers): ").strip()
+        # role's available at this stage should only be client, Higher roles can then upgrade them.
         if role in valid_roles:
             break
         else:
